@@ -32,6 +32,6 @@
     "href": "software.html",
     "title": "Software",
     "section": "",
-    "text": "Software\nSoftware\nSoftware & code\nTools and materials for reproducible statistical modelling.\n\nemhawkes\nAn R package for exponential multivariate Hawkes processes.\nPackage on CRAN ↗\ninstall.packages(\"emhawkes\")"
+    "text": "Software\nSoftware\nSoftware & code\nTools and materials for reproducible statistical modelling.\n\nemhawkes\nAn R package for exponential multivariate Hawkes processes.\n\nDocumentation ↗\nSource on GitHub ↗\nPackage on CRAN ↗\n\ninstall.packages(\"emhawkes\")"
   }
 ]

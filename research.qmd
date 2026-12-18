@@ -48,7 +48,7 @@ description: "Journal articles and working papers by Kyungsub Lee on point proce
 <p>Journal of Forecasting</p>
 <a class="paperlink" href="https://doi.org/10.1002/for.70209">Article ↗</a>
 <span aria-hidden="true"> · </span> <a class="paperlink" href="https://arxiv.org/abs/2604.00346">arXiv ↗</a>
-<button type="button" class="paper-summary-button" aria-haspopup="dialog" aria-controls="paper-summary-1" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Plain-language summary</button>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-haspopup="dialog" aria-controls="paper-summary-1" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Plain-language summary</button>
 <dialog class="paper-summary" id="paper-summary-1" aria-labelledby="paper-summary-1-title">
 <h4 id="paper-summary-1-title" tabindex="-1" autofocus>Plain-language summary</h4>
 <p>This study predicts how long it will take for the midpoint between a stock&#x27;s best buy and sell prices to change again. It follows up on a model introduced in 2025 and shows when that model is stable over time. The model lets recent price changes have an effect that gradually fades, and it can account for both very short and unusually long waits. In tests on Apple stock data, one version came closest to the observed waiting times when errors were measured in units of time, while other models did better when errors were measured in proportion to each wait.</p>

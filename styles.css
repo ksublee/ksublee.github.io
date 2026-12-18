@@ -9,7 +9,19 @@
 
 .interests{padding-left:20px}.interests li{margin:4px 0}.contact .interests{color:var(--muted);font-size:15px}
 
-.paper-summary-button, .paper-summary button {
+.paper-summary-button {
+  appearance: none;
+  background: none;
+  border: 0;
+  color: var(--accent);
+  cursor: pointer;
+  font: inherit;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.paper-summary-button:hover { color: var(--ink); }
+.paper-summary button {
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: 4px;
@@ -19,18 +31,17 @@
   font-size: 14px;
   padding: 3px 9px;
 }
-.paper-summary-button { margin: 6px 0 0 10px; }
-.paper-summary-button:hover, .paper-summary button:hover { border-color: var(--accent); }
+.paper-summary button:hover { border-color: var(--accent); }
 .paper-summary-button:focus-visible, .paper-summary button:focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 3px;
 }
 .paper-summary {
-  width: 560px;
+  width: 440px;
   max-width: calc(100% - 32px);
   max-height: calc(100% - 32px);
   overflow: auto;
-  padding: clamp(18px, 4vw, 28px);
+  padding: clamp(16px, 4vw, 24px);
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--paper);

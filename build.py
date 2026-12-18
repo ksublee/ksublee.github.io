@@ -42,7 +42,8 @@ def articles(papers, working=False, show_summaries=False):
         if show_summaries and paper.get("plain_summary"):
             dialog_id = f'paper-summary-{number}'
             parts.extend([
-                f'<button type="button" class="paper-summary-button" aria-haspopup="dialog" aria-controls="{dialog_id}" '
+                '<span aria-hidden="true"> · </span> '
+                f'<button type="button" class="paperlink paper-summary-button" aria-haspopup="dialog" aria-controls="{dialog_id}" '
                 'onclick="document.getElementById(this.getAttribute(\'aria-controls\')).showModal()">Plain-language summary</button>',
                 f'<dialog class="paper-summary" id="{dialog_id}" aria-labelledby="{dialog_id}-title">',
                 f'<h4 id="{dialog_id}-title" tabindex="-1" autofocus>Plain-language summary</h4>',

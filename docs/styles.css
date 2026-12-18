@@ -50,4 +50,7 @@
 .paper-summary::backdrop { background: rgb(24 51 72 / 45%); }
 .paper-summary h4 { margin: 0 0 12px; color: var(--ink); font-size: 20px; }
 .pub .paper-summary p { margin: 0 0 14px; color: var(--text); font-size: 16px; }
+.paper-summary h5 { margin: 12px 0 4px; color: var(--ink); font-size: 14px; }
+.paper-summary-links { margin: 0 0 14px; padding-left: 18px; font-size: 14px; line-height: 1.5; }
+.paper-summary-links li + li { margin-top: 5px; }
 .paper-summary form { text-align: right; }

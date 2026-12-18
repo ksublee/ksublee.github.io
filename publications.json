@@ -6,35 +6,48 @@
     "url": "https://doi.org/10.1002/for.70209",
     "arxiv": "https://arxiv.org/abs/2604.00346",
     "plain_summary": "This study predicts how long it will take for the midpoint between a stock's best buy and sell prices to change again. It follows up on a model introduced in 2025 and shows when that model is stable over time. The model lets recent price changes have an effect that gradually fades, and it can account for both very short and unusually long waits. In tests on Apple stock data, one version came closest to the observed waiting times when errors were measured in units of time, while other models did better when errors were measured in proportion to each wait.",
-    "earlier_study": "https://arxiv.org/abs/2401.13890"
+    "earlier_studies": [
+      "https://doi.org/10.1007/s11009-025-10159-5"
+    ]
   },
   {
     "title": "Price predictability in limit order book with deep learning model",
     "year": 2026,
     "journal": "Applied Economics Letters",
     "url": "https://doi.org/10.1080/13504851.2024.2409330",
-    "arxiv": "https://arxiv.org/abs/2409.14157"
+    "arxiv": "https://arxiv.org/abs/2409.14157",
+    "plain_summary": "This study uses deep learning to predict whether a stock's quoted price will rise, fall, or stay roughly the same over a short interval. It shows that a common way of defining the prediction target can make the task look easier by including prices already observed. With a target based on future prices, price history alone did little to predict direction, while differences in the amounts buyers and sellers were offering helped."
   },
   {
     "title": "Self and mutually exciting point process embedding flexible residuals and intensity with discretely Markovian dynamics",
     "year": 2025,
     "journal": "Methodology and Computing in Applied Probability",
     "url": "https://doi.org/10.1007/s11009-025-10159-5",
-    "arxiv": "https://arxiv.org/abs/2401.13890"
+    "arxiv": "https://arxiv.org/abs/2401.13890",
+    "plain_summary": "This paper extends the Hawkes model, which describes how one event can trigger a burst of later events. It gives the model more freedom to describe the time between events while keeping the rules for fitting and simulation manageable. In high-frequency market data, the flexible model matched the distribution more closely and gave more stable estimates across different data preparation choices than the standard Hawkes model. Later studies used this approach to forecast price-change times and to model effects that fade more slowly."
   },
   {
     "title": "Application of Hawkes volatility in the observation of filtered high‐frequency price process in tick structures",
     "year": 2024,
     "journal": "Applied Stochastic Models in Business and Industry",
     "url": "https://doi.org/10.1002/asmb.2892",
-    "arxiv": "https://arxiv.org/abs/2207.05939"
+    "arxiv": "https://arxiv.org/abs/2207.05939",
+    "plain_summary": "This study develops a formula for estimating volatility from individual price changes, using their timing and, when available, the size of each move. It broadens earlier Hawkes volatility formulas by allowing upward and downward moves to behave differently and letting the size of a move depend on recent activity. On stock quotes sampled every tenth of a second, the model gave stable estimates during the trading day, and those estimates became more predictive of full-day volatility as the day progressed.",
+    "earlier_studies": [
+      "https://doi.org/10.1016/j.jempfin.2016.08.004",
+      "https://doi.org/10.1016/j.jedc.2017.04.004"
+    ]
   },
   {
     "title": "Multi-kernel property in high-frequency price dynamics under Hawkes model",
     "year": 2024,
     "journal": "Studies in Nonlinear Dynamics & Econometrics",
     "url": "https://doi.org/10.1515/snde-2022-0049",
-    "arxiv": "https://arxiv.org/abs/2302.11822"
+    "arxiv": "https://arxiv.org/abs/2302.11822",
+    "plain_summary": "This study asks whether market prices show signs of reacting to earlier price moves at different speeds. It extends an earlier one-speed Hawkes model by allowing several rates at which the effect of a move fades. In U.S. stock data, the model picked out three response speeds and estimated how much each contributed to price changes.",
+    "earlier_studies": [
+      "https://doi.org/10.1016/j.jedc.2017.04.004"
+    ]
   },
   {
     "title": "Modeling bid and ask price dynamics with an extended Hawkes process and its empirical applications for high-frequency stock market data",
@@ -44,14 +57,20 @@
     "coauthors": [
       "Byoung Ki Seo"
     ],
-    "arxiv": "https://arxiv.org/abs/2201.10173"
+    "arxiv": "https://arxiv.org/abs/2201.10173",
+    "plain_summary": "This study models how the best buy and sell quotes move together. It extends the Hawkes model so that past events can encourage or discourage later moves and the gap between the two quotes constrains which moves are possible. In U.S. stock data, the model showed a tendency for that gap to narrow and captured changes in trading behavior during the 2010 Flash Crash."
   },
   {
     "title": "Recurrent neural network based parameter estimation of Hawkes model on high-frequency financial data",
     "year": 2023,
     "journal": "Finance Research Letters",
     "url": "https://doi.org/10.1016/j.frl.2023.103922",
-    "arxiv": "https://arxiv.org/abs/2304.11883"
+    "arxiv": "https://arxiv.org/abs/2304.11883",
+    "plain_summary": "This study uses a neural network that reads price changes in sequence to estimate a Hawkes model more quickly. It uses the fitted model to calculate volatility as in earlier Hawkes volatility studies. In simulations and real market data, the network was much faster than repeatedly fitting the model by standard methods, with similar accuracy, and could update volatility estimates as new prices arrived.",
+    "earlier_studies": [
+      "https://doi.org/10.1016/j.jedc.2017.04.004",
+      "https://doi.org/10.1002/asmb.2892"
+    ]
   },
   {
     "title": "Optimal market-making strategies under synchronised order arrivals with deep neural networks",
@@ -62,7 +81,8 @@
       "So Eun Choi",
       "Hyun Jin Jang",
       "Harry Zheng"
-    ]
+    ],
+    "plain_summary": "This study asks where a market maker should place buy and sell orders when activity on the two sides tends to move together. The authors found evidence of this link in stock market data and trained a neural network to approximate the best order placement rule. In simulations, the strategy kept the stock position under tighter control and earned steadier profits than the alternatives tested."
   },
   {
     "title": "Analytic formula for option margin with liquidity costs under dynamic delta hedging",
@@ -72,7 +92,8 @@
     "coauthors": [
       "Byoung Ki Seo"
     ],
-    "arxiv": "https://arxiv.org/abs/2103.15302"
+    "arxiv": "https://arxiv.org/abs/2103.15302",
+    "plain_summary": "This paper estimates the cost of trading as an investor repeatedly adjusts a hedge for a stock option. It derives a formula that uses option prices and accounts for how larger trades move the price paid. The formula gives the expected cost much faster than simulation and shows that, under the model, doubling the number of options quadruples that cost."
   },
   {
     "title": "Computational method for probability distribution on recursive relationships in financial applications",
@@ -82,7 +103,12 @@
     "coauthors": [
       "Jong Jun Park"
     ],
-    "arxiv": "https://arxiv.org/abs/1908.04959"
+    "arxiv": "https://arxiv.org/abs/1908.04959",
+    "plain_summary": "This paper gives a step-by-step method for finding the range and likelihood of outcomes when a financial quantity adds up effects from several dates. It extends the earlier calculation of hedging errors to a broader class of price models and other hedging rules, and gives another way to price options tied to an average price. The numerical examples were accurate across tasks that included hedging errors, option pricing, and a statistical test.",
+    "earlier_studies": [
+      "https://doi.org/10.4208/eajam.010116.220516a",
+      "https://doi.org/10.1002/fut.21591"
+    ]
   },
   {
     "title": "Systemic risk in market microstructure of crude oil and gasoline futures prices: a Hawkes flocking model approach",
@@ -93,7 +119,8 @@
       "Hyun Jin Jang",
       "Kiseop Lee"
     ],
-    "arxiv": "https://arxiv.org/abs/2012.04181"
+    "arxiv": "https://arxiv.org/abs/2012.04181",
+    "plain_summary": "This study looks at how sudden price moves spread between crude oil and gasoline futures. It uses a Hawkes model to distinguish activity generated within each market from effects transmitted from the other. In about a decade of data, crude oil generated more of its own activity, while gasoline had the stronger influence on crude oil. That gap in influence narrowed over time."
   },
   {
     "title": "Tree based ensemble model for developing and evaluating automated valuation models: the case of Seoul residential apartment",
@@ -102,7 +129,8 @@
     "url": "https://doi.org/10.7465/jkdi.2020.31.2.375",
     "coauthors": [
       "Inho Kim"
-    ]
+    ],
+    "plain_summary": "This study estimates Seoul apartment prices using models that combine many decision trees. It compared the models on more than 710,000 actual transactions from 2010 through 2018. The tree-based models performed better in the comparisons, and floor area and geographic location stood out as important inputs."
   },
   {
     "title": "Filtered historical simulation for initial margin of interest rate swap under Korean market",
@@ -111,7 +139,8 @@
     "url": "https://doi.org/10.1080/1540496X.2018.1456917",
     "coauthors": [
       "Byoung Ki Seo"
-    ]
+    ],
+    "plain_summary": "This study estimates how much collateral a clearinghouse should require for interest rate swaps in Korea. It replays past rate changes after adjusting them for shifts in volatility. One common volatility model gave erratic estimates for short-term rates, so the paper proposes a way to make the estimates more stable."
   },
   {
     "title": "Marked Hawkes process modeling of price dynamics and volatility estimation",
@@ -121,7 +150,11 @@
     "coauthors": [
       "Byoung Ki Seo"
     ],
-    "arxiv": "https://arxiv.org/abs/1907.12025"
+    "arxiv": "https://arxiv.org/abs/1907.12025",
+    "plain_summary": "This paper extends an earlier Hawkes model of stock price changes to account for the size of each move. It examines whether large jumps change the chance of later moves and derives a way to estimate volatility from both the timing and size of jumps. In simulations and stock market data, the model gave useful estimates of how volatility changed during the trading day.",
+    "earlier_studies": [
+      "https://doi.org/10.1016/j.jedc.2017.04.004"
+    ]
   },
   {
     "title": "Modeling microstructure price dynamics with symmetric Hawkes and diffusion model using ultra-high-frequency stock data",
@@ -131,7 +164,8 @@
     "coauthors": [
       "Byoung Ki Seo"
     ],
-    "arxiv": "https://arxiv.org/abs/1908.05089"
+    "arxiv": "https://arxiv.org/abs/1908.05089",
+    "plain_summary": "This paper models small upward and downward stock price changes as events that can trigger more moves. It uses that model to estimate volatility over short intervals and develops a continuous version that is easier to analyze. In S&P 500 stock data, the event model tracked changes in volatility during the day, and the continuous version showed similar patterns. Later work added jump sizes and allowed price moves to influence activity at several speeds."
   },
   {
     "title": "Performance of tail hedged portfolio with third moment variation swap",
@@ -141,14 +175,22 @@
     "coauthors": [
       "Byoung Ki Seo"
     ],
-    "arxiv": "https://arxiv.org/abs/1908.05105"
+    "arxiv": "https://arxiv.org/abs/1908.05105",
+    "plain_summary": "This study tests a contract introduced in earlier work to protect a portfolio against unusually large losses. It calculates the probability of gains and losses with and without the contract under models where volatility changes and prices can jump. In those models, the protected portfolio had more balanced gains and losses and fewer extreme outcomes.",
+    "earlier_studies": [
+      "https://doi.org/10.1002/fut.21635"
+    ]
   },
   {
     "title": "Risk-neutral option pricing under GARCH intensity model",
     "year": 2017,
     "journal": "International Journal of Pure and Applied Mathematics",
     "url": "https://doi.org/10.12732/ijpam.v114i3.17",
-    "arxiv": "https://arxiv.org/abs/1908.05405"
+    "arxiv": "https://arxiv.org/abs/1908.05405",
+    "plain_summary": "This paper takes an earlier model that tracks upward and downward stock price moves separately and adapts it to price options. The model allows volatility to cluster and to respond differently to gains and losses. It shows how the volatility used to price options can differ from the volatility estimated from past returns.",
+    "earlier_studies": [
+      "https://doi.org/10.1007/s10182-013-0219-8"
+    ]
   },
   {
     "title": "Distribution of discrete time delta-hedging error via a recursive relation",
@@ -158,14 +200,19 @@
     "coauthors": [
       "Minseok Park",
       "Geon Ho Choe"
-    ]
+    ],
+    "plain_summary": "Even a carefully managed option hedge can gain or lose money when it is adjusted only at set times. This paper works backward from the end of the hedge to estimate how likely different gains and losses are. It computes those probabilities for price models with and without sudden jumps and compares the estimates with simulations. A later paper extended the method to more general price models and other hedging rules."
   },
   {
     "title": "Probabilistic and statistical properties of moment variations and their use in inference and estimation based on high frequency return data",
     "year": 2016,
     "journal": "Studies in Nonlinear Dynamics and Econometrics",
     "url": "https://doi.org/10.1515/snde-2014-0037",
-    "arxiv": "https://arxiv.org/abs/1311.5036"
+    "arxiv": "https://arxiv.org/abs/1311.5036",
+    "plain_summary": "This study takes measures introduced in earlier work for how uneven stock returns are and how often extreme moves occur. It uses those measures, calculated from high-frequency S&P 500 data, to estimate how market volatility changes over time. A simpler estimation method performed well compared with a more complex method that made greater use of patterns across successive days.",
+    "earlier_studies": [
+      "https://doi.org/10.1002/fut.21635"
+    ]
   },
   {
     "title": "Conditional correlation in asset return and GARCH intensity model",
@@ -175,7 +222,8 @@
     "coauthors": [
       "Geon Ho Choe"
     ],
-    "arxiv": "https://arxiv.org/abs/1311.4977"
+    "arxiv": "https://arxiv.org/abs/1311.4977",
+    "plain_summary": "This paper models upward and downward price moves separately to study whether gains and losses relate differently to past volatility. The rates of the two kinds of moves change over time, which lets the model capture periods of unusually calm or volatile trading. In S&P 500 data, allowing for the difference between gains and losses modestly improved the model's fit. A later paper adapted the same model to price options."
   },
   {
     "title": "High moment variations and their application",
@@ -185,13 +233,15 @@
     "coauthors": [
       "Geon Ho Choe"
     ],
-    "arxiv": "https://arxiv.org/abs/1311.4973"
+    "arxiv": "https://arxiv.org/abs/1311.4973",
+    "plain_summary": "This paper uses high-frequency prices to measure whether gains and losses are unbalanced and how prone returns are to extreme moves. It also shows how contracts tied to these measures can make a portfolio's returns more balanced and extreme outcomes less frequent under the model. Later studies used the measures to estimate volatility and examined one of the contracts in more detail."
   },
   {
     "title": "Recursive formula for arithmetic Asian option prices",
     "year": 2014,
     "journal": "Journal of Futures Markets",
     "url": "https://doi.org/10.1002/fut.21591",
-    "arxiv": "https://arxiv.org/abs/1311.4969"
+    "arxiv": "https://arxiv.org/abs/1311.4969",
+    "plain_summary": "This paper develops a step-by-step formula for pricing an option whose payoff depends on the average of several observed prices. The method uses the prices of ordinary European options as inputs. Numerical examples show how it works with both smooth price changes and sudden jumps, and a later paper gives a different calculation using the model's price probabilities directly."
   }
 ]

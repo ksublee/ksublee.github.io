@@ -26,7 +26,17 @@ def coauthors(names):
     return ", ".join(names[:-1]) + ", and " + names[-1]
 
 
-def articles(papers, working=False, show_summaries=False):
+def research_links(papers):
+    by_url = {paper["url"]: paper for paper in papers}
+    links = {url: {"Earlier work": [], "Follow-up work": []} for url in by_url}
+    for paper in papers:
+        for earlier_url in paper.get("earlier_studies", []):
+            links[paper["url"]]["Earlier work"].append(by_url[earlier_url])
+            links[earlier_url]["Follow-up work"].append(paper)
+    return links
+
+
+def articles(papers, working=False, related=None):
     result = []
     for number, paper in enumerate(papers, start=1):
         url = escape(paper["url"], quote=True)
@@ -39,19 +49,26 @@ def articles(papers, working=False, show_summaries=False):
         parts.append(f'<a class="paperlink" href="{url}">{label} ↗</a>')
         if not working and paper.get("arxiv"):
             parts.append(f'<span aria-hidden="true"> · </span> <a class="paperlink" href="{escape(paper["arxiv"], quote=True)}">arXiv ↗</a>')
-        if show_summaries and paper.get("plain_summary"):
-            dialog_id = f'paper-summary-{number}'
+        if related is not None and paper.get("plain_summary"):
+            prefix = 'paper-summary-working' if working else 'paper-summary'
+            dialog_id = f'{prefix}-{number}'
+            accessible_label = escape(f'Summary of {paper["title"]}', quote=True)
             parts.extend([
                 '<span aria-hidden="true"> · </span> '
-                f'<button type="button" class="paperlink paper-summary-button" aria-haspopup="dialog" aria-controls="{dialog_id}" '
-                'onclick="document.getElementById(this.getAttribute(\'aria-controls\')).showModal()">Plain-language summary</button>',
+                f'<button type="button" class="paperlink paper-summary-button" aria-label="{accessible_label}" '
+                f'aria-haspopup="dialog" aria-controls="{dialog_id}" '
+                'onclick="document.getElementById(this.getAttribute(\'aria-controls\')).showModal()">Summary</button>',
                 f'<dialog class="paper-summary" id="{dialog_id}" aria-labelledby="{dialog_id}-title">',
-                f'<h4 id="{dialog_id}-title" tabindex="-1" autofocus>Plain-language summary</h4>',
+                f'<h4 id="{dialog_id}-title" tabindex="-1" autofocus>Summary</h4>',
                 f'<p>{escape(paper["plain_summary"])}</p>',
             ])
-            if paper.get("earlier_study"):
-                earlier_study = escape(paper["earlier_study"], quote=True)
-                parts.append(f'<p><a href="{earlier_study}">Earlier study ↗</a></p>')
+            for label, studies in related[paper['url']].items():
+                if studies:
+                    parts.append(f'<h5>{label}</h5><ul class="paper-summary-links">')
+                    for study in studies:
+                        link = escape(study.get("arxiv", study["url"]), quote=True)
+                        parts.append(f'<li><a href="{link}">{escape(study["title"])} ↗</a></li>')
+                    parts.append('</ul>')
             parts.extend(['<form method="dialog"><button>Close</button></form>', '</dialog>'])
         parts.append('</div></article>')
         result.append("\n".join(parts))
@@ -70,9 +87,10 @@ def replace_block(text, name, content):
 def main():
     papers = sorted(json.loads(read("publications.json")), key=lambda p: -p["year"])
     working = sorted(json.loads(read("working-papers.json")), key=lambda p: -p["year"])
+    links = research_links(papers + working)
     blocks = {
         "index": {"recent": articles(papers[:3]), "working": articles(working, True)},
-        "research": {"journal": articles(papers, show_summaries=True), "working": articles(working, True)},
+        "research": {"journal": articles(papers, related=links), "working": articles(working, True, related=links)},
         "cv": {"journal": articles(papers), "working": articles(working, True)},
     }
     sources = {}

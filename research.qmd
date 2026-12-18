@@ -28,17 +28,51 @@ description: "Journal articles and working papers by Kyungsub Lee on point proce
 <p class="coauthors">with Kennedy Titus Kayaki</p>
 <p>Working paper</p>
 <a class="paperlink" href="https://arxiv.org/abs/2609.06422">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Asymmetric long-memory GARCH: sign-dependent kernel injection in a two-dimensional Markov chain" aria-haspopup="dialog" aria-controls="paper-summary-working-1" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-working-1" aria-labelledby="paper-summary-working-1-title">
+<h4 id="paper-summary-working-1-title" tabindex="-1" autofocus>Summary</h4>
+<p>This study extends an earlier long-memory volatility model so that gains and losses can affect volatility with different strengths and for different lengths of time. Across five stock indices and Bitcoin, the clearest difference was in the size of the initial effect. Some markets also showed a difference in how long the effect lasted. Forecasts on later data were broadly comparable with those from standard models.</p>
+<h5>Earlier work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/2607.25189">Long-memory GARCH via a two-dimensional Markov chain ↗</a></li>
+</ul>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2026</div><div>
 <h3><a href="https://arxiv.org/abs/2607.25189">Long-memory GARCH via a two-dimensional Markov chain</a></h3>
 <p class="coauthors">with Kennedy Titus Kayaki</p>
 <p>Working paper</p>
 <a class="paperlink" href="https://arxiv.org/abs/2607.25189">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Long-memory GARCH via a two-dimensional Markov chain" aria-haspopup="dialog" aria-controls="paper-summary-working-2" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-working-2" aria-labelledby="paper-summary-working-2-title">
+<h4 id="paper-summary-working-2-title" tabindex="-1" autofocus>Summary</h4>
+<p>This study adapts a method from earlier work on waiting times between market events to estimate volatility. The model updates just two numbers after each shock, one for current volatility and one for how slowly the shock&#x27;s influence fades. It captured persistent volatility and gave competitive forecasts, although a standard long-memory model had lower average forecast error on the measure used. A follow-up lets gains and losses affect volatility differently.</p>
+<h5>Earlier work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/2607.20838">A Markov duration model with power-law decay via level-slope matching ↗</a></li>
+</ul>
+<h5>Follow-up work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/2609.06422">Asymmetric long-memory GARCH: sign-dependent kernel injection in a two-dimensional Markov chain ↗</a></li>
+</ul>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2026</div><div>
 <h3><a href="https://arxiv.org/abs/2607.20838">A Markov duration model with power-law decay via level-slope matching</a></h3>
 <p>Working paper</p>
 <a class="paperlink" href="https://arxiv.org/abs/2607.20838">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of A Markov duration model with power-law decay via level-slope matching" aria-haspopup="dialog" aria-controls="paper-summary-working-3" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-working-3" aria-labelledby="paper-summary-working-3-title">
+<h4 id="paper-summary-working-3-title" tabindex="-1" autofocus>Summary</h4>
+<p>This study builds on earlier work on the time between price changes by allowing the effect of past moves to fade more slowly. It tracks that effect with two numbers, the current strength and how quickly it fades. In S&amp;P 500 futures and Nvidia stock quote data, the slower decay gave better probability forecasts than a faster-decay version, while comparisons with another standard model depended on the size of the price change studied. A later study adapted the same update rule to volatility.</p>
+<h5>Earlier work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/2604.00346">Forecasting duration in high-frequency financial data using a self-exciting flexible residual point process ↗</a></li>
+<li><a href="https://arxiv.org/abs/2401.13890">Self and mutually exciting point process embedding flexible residuals and intensity with discretely Markovian dynamics ↗</a></li>
+</ul>
+<h5>Follow-up work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/2607.25189">Long-memory GARCH via a two-dimensional Markov chain ↗</a></li>
+</ul>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <!-- generated:working:end -->
 <h2>Journal articles</h2>
@@ -48,11 +82,16 @@ description: "Journal articles and working papers by Kyungsub Lee on point proce
 <p>Journal of Forecasting</p>
 <a class="paperlink" href="https://doi.org/10.1002/for.70209">Article ↗</a>
 <span aria-hidden="true"> · </span> <a class="paperlink" href="https://arxiv.org/abs/2604.00346">arXiv ↗</a>
-<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-haspopup="dialog" aria-controls="paper-summary-1" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Plain-language summary</button>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Forecasting duration in high-frequency financial data using a self-exciting flexible residual point process" aria-haspopup="dialog" aria-controls="paper-summary-1" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
 <dialog class="paper-summary" id="paper-summary-1" aria-labelledby="paper-summary-1-title">
-<h4 id="paper-summary-1-title" tabindex="-1" autofocus>Plain-language summary</h4>
+<h4 id="paper-summary-1-title" tabindex="-1" autofocus>Summary</h4>
 <p>This study predicts how long it will take for the midpoint between a stock&#x27;s best buy and sell prices to change again. It follows up on a model introduced in 2025 and shows when that model is stable over time. The model lets recent price changes have an effect that gradually fades, and it can account for both very short and unusually long waits. In tests on Apple stock data, one version came closest to the observed waiting times when errors were measured in units of time, while other models did better when errors were measured in proportion to each wait.</p>
-<p><a href="https://arxiv.org/abs/2401.13890">Earlier study ↗</a></p>
+<h5>Earlier work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/2401.13890">Self and mutually exciting point process embedding flexible residuals and intensity with discretely Markovian dynamics ↗</a></li>
+</ul>
+<h5>Follow-up work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/2607.20838">A Markov duration model with power-law decay via level-slope matching ↗</a></li>
+</ul>
 <form method="dialog"><button>Close</button></form>
 </dialog>
 </div></article>
@@ -61,24 +100,62 @@ description: "Journal articles and working papers by Kyungsub Lee on point proce
 <p>Applied Economics Letters</p>
 <a class="paperlink" href="https://doi.org/10.1080/13504851.2024.2409330">Article ↗</a>
 <span aria-hidden="true"> · </span> <a class="paperlink" href="https://arxiv.org/abs/2409.14157">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Price predictability in limit order book with deep learning model" aria-haspopup="dialog" aria-controls="paper-summary-2" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-2" aria-labelledby="paper-summary-2-title">
+<h4 id="paper-summary-2-title" tabindex="-1" autofocus>Summary</h4>
+<p>This study uses deep learning to predict whether a stock&#x27;s quoted price will rise, fall, or stay roughly the same over a short interval. It shows that a common way of defining the prediction target can make the task look easier by including prices already observed. With a target based on future prices, price history alone did little to predict direction, while differences in the amounts buyers and sellers were offering helped.</p>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2025</div><div>
 <h3><a href="https://doi.org/10.1007/s11009-025-10159-5">Self and mutually exciting point process embedding flexible residuals and intensity with discretely Markovian dynamics</a></h3>
 <p>Methodology and Computing in Applied Probability</p>
 <a class="paperlink" href="https://doi.org/10.1007/s11009-025-10159-5">Article ↗</a>
 <span aria-hidden="true"> · </span> <a class="paperlink" href="https://arxiv.org/abs/2401.13890">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Self and mutually exciting point process embedding flexible residuals and intensity with discretely Markovian dynamics" aria-haspopup="dialog" aria-controls="paper-summary-3" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-3" aria-labelledby="paper-summary-3-title">
+<h4 id="paper-summary-3-title" tabindex="-1" autofocus>Summary</h4>
+<p>This paper extends the Hawkes model, which describes how one event can trigger a burst of later events. It gives the model more freedom to describe the time between events while keeping the rules for fitting and simulation manageable. In high-frequency market data, the flexible model matched the distribution more closely and gave more stable estimates across different data preparation choices than the standard Hawkes model. Later studies used this approach to forecast price-change times and to model effects that fade more slowly.</p>
+<h5>Follow-up work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/2604.00346">Forecasting duration in high-frequency financial data using a self-exciting flexible residual point process ↗</a></li>
+<li><a href="https://arxiv.org/abs/2607.20838">A Markov duration model with power-law decay via level-slope matching ↗</a></li>
+</ul>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2024</div><div>
 <h3><a href="https://doi.org/10.1002/asmb.2892">Application of Hawkes volatility in the observation of filtered high‐frequency price process in tick structures</a></h3>
 <p>Applied Stochastic Models in Business and Industry</p>
 <a class="paperlink" href="https://doi.org/10.1002/asmb.2892">Article ↗</a>
 <span aria-hidden="true"> · </span> <a class="paperlink" href="https://arxiv.org/abs/2207.05939">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Application of Hawkes volatility in the observation of filtered high‐frequency price process in tick structures" aria-haspopup="dialog" aria-controls="paper-summary-4" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-4" aria-labelledby="paper-summary-4-title">
+<h4 id="paper-summary-4-title" tabindex="-1" autofocus>Summary</h4>
+<p>This study develops a formula for estimating volatility from individual price changes, using their timing and, when available, the size of each move. It broadens earlier Hawkes volatility formulas by allowing upward and downward moves to behave differently and letting the size of a move depend on recent activity. On stock quotes sampled every tenth of a second, the model gave stable estimates during the trading day, and those estimates became more predictive of full-day volatility as the day progressed.</p>
+<h5>Earlier work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/1907.12025">Marked Hawkes process modeling of price dynamics and volatility estimation ↗</a></li>
+<li><a href="https://arxiv.org/abs/1908.05089">Modeling microstructure price dynamics with symmetric Hawkes and diffusion model using ultra-high-frequency stock data ↗</a></li>
+</ul>
+<h5>Follow-up work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/2304.11883">Recurrent neural network based parameter estimation of Hawkes model on high-frequency financial data ↗</a></li>
+</ul>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2024</div><div>
 <h3><a href="https://doi.org/10.1515/snde-2022-0049">Multi-kernel property in high-frequency price dynamics under Hawkes model</a></h3>
 <p>Studies in Nonlinear Dynamics &amp; Econometrics</p>
 <a class="paperlink" href="https://doi.org/10.1515/snde-2022-0049">Article ↗</a>
 <span aria-hidden="true"> · </span> <a class="paperlink" href="https://arxiv.org/abs/2302.11822">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Multi-kernel property in high-frequency price dynamics under Hawkes model" aria-haspopup="dialog" aria-controls="paper-summary-5" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-5" aria-labelledby="paper-summary-5-title">
+<h4 id="paper-summary-5-title" tabindex="-1" autofocus>Summary</h4>
+<p>This study asks whether market prices show signs of reacting to earlier price moves at different speeds. It extends an earlier one-speed Hawkes model by allowing several rates at which the effect of a move fades. In U.S. stock data, the model picked out three response speeds and estimated how much each contributed to price changes.</p>
+<h5>Earlier work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/1908.05089">Modeling microstructure price dynamics with symmetric Hawkes and diffusion model using ultra-high-frequency stock data ↗</a></li>
+</ul>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2023</div><div>
 <h3><a href="https://doi.org/10.1093/jjfinec/nbab029">Modeling bid and ask price dynamics with an extended Hawkes process and its empirical applications for high-frequency stock market data</a></h3>
@@ -86,18 +163,40 @@ description: "Journal articles and working papers by Kyungsub Lee on point proce
 <p>Journal of Financial Econometrics</p>
 <a class="paperlink" href="https://doi.org/10.1093/jjfinec/nbab029">Article ↗</a>
 <span aria-hidden="true"> · </span> <a class="paperlink" href="https://arxiv.org/abs/2201.10173">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Modeling bid and ask price dynamics with an extended Hawkes process and its empirical applications for high-frequency stock market data" aria-haspopup="dialog" aria-controls="paper-summary-6" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-6" aria-labelledby="paper-summary-6-title">
+<h4 id="paper-summary-6-title" tabindex="-1" autofocus>Summary</h4>
+<p>This study models how the best buy and sell quotes move together. It extends the Hawkes model so that past events can encourage or discourage later moves and the gap between the two quotes constrains which moves are possible. In U.S. stock data, the model showed a tendency for that gap to narrow and captured changes in trading behavior during the 2010 Flash Crash.</p>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2023</div><div>
 <h3><a href="https://doi.org/10.1016/j.frl.2023.103922">Recurrent neural network based parameter estimation of Hawkes model on high-frequency financial data</a></h3>
 <p>Finance Research Letters</p>
 <a class="paperlink" href="https://doi.org/10.1016/j.frl.2023.103922">Article ↗</a>
 <span aria-hidden="true"> · </span> <a class="paperlink" href="https://arxiv.org/abs/2304.11883">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Recurrent neural network based parameter estimation of Hawkes model on high-frequency financial data" aria-haspopup="dialog" aria-controls="paper-summary-7" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-7" aria-labelledby="paper-summary-7-title">
+<h4 id="paper-summary-7-title" tabindex="-1" autofocus>Summary</h4>
+<p>This study uses a neural network that reads price changes in sequence to estimate a Hawkes model more quickly. It uses the fitted model to calculate volatility as in earlier Hawkes volatility studies. In simulations and real market data, the network was much faster than repeatedly fitting the model by standard methods, with similar accuracy, and could update volatility estimates as new prices arrived.</p>
+<h5>Earlier work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/1908.05089">Modeling microstructure price dynamics with symmetric Hawkes and diffusion model using ultra-high-frequency stock data ↗</a></li>
+<li><a href="https://arxiv.org/abs/2207.05939">Application of Hawkes volatility in the observation of filtered high‐frequency price process in tick structures ↗</a></li>
+</ul>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2021</div><div>
 <h3><a href="https://doi.org/10.1016/j.jedc.2021.104098">Optimal market-making strategies under synchronised order arrivals with deep neural networks</a></h3>
 <p class="coauthors">with So Eun Choi, Hyun Jin Jang, and Harry Zheng</p>
 <p>Journal of Economic Dynamics and Control</p>
 <a class="paperlink" href="https://doi.org/10.1016/j.jedc.2021.104098">Article ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Optimal market-making strategies under synchronised order arrivals with deep neural networks" aria-haspopup="dialog" aria-controls="paper-summary-8" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-8" aria-labelledby="paper-summary-8-title">
+<h4 id="paper-summary-8-title" tabindex="-1" autofocus>Summary</h4>
+<p>This study asks where a market maker should place buy and sell orders when activity on the two sides tends to move together. The authors found evidence of this link in stock market data and trained a neural network to approximate the best order placement rule. In simulations, the strategy kept the stock position under tighter control and earned steadier profits than the alternatives tested.</p>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2021</div><div>
 <h3><a href="https://doi.org/10.1080/00036846.2021.1881430">Analytic formula for option margin with liquidity costs under dynamic delta hedging</a></h3>
@@ -105,6 +204,12 @@ description: "Journal articles and working papers by Kyungsub Lee on point proce
 <p>Applied Economics</p>
 <a class="paperlink" href="https://doi.org/10.1080/00036846.2021.1881430">Article ↗</a>
 <span aria-hidden="true"> · </span> <a class="paperlink" href="https://arxiv.org/abs/2103.15302">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Analytic formula for option margin with liquidity costs under dynamic delta hedging" aria-haspopup="dialog" aria-controls="paper-summary-9" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-9" aria-labelledby="paper-summary-9-title">
+<h4 id="paper-summary-9-title" tabindex="-1" autofocus>Summary</h4>
+<p>This paper estimates the cost of trading as an investor repeatedly adjusts a hedge for a stock option. It derives a formula that uses option prices and accounts for how larger trades move the price paid. The formula gives the expected cost much faster than simulation and shows that, under the model, doubling the number of options quadruples that cost.</p>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2020</div><div>
 <h3><a href="https://doi.org/10.1017/S0269964818000517">Computational method for probability distribution on recursive relationships in financial applications</a></h3>
@@ -112,6 +217,16 @@ description: "Journal articles and working papers by Kyungsub Lee on point proce
 <p>Probability in the Engineering and Informational Sciences</p>
 <a class="paperlink" href="https://doi.org/10.1017/S0269964818000517">Article ↗</a>
 <span aria-hidden="true"> · </span> <a class="paperlink" href="https://arxiv.org/abs/1908.04959">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Computational method for probability distribution on recursive relationships in financial applications" aria-haspopup="dialog" aria-controls="paper-summary-10" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-10" aria-labelledby="paper-summary-10-title">
+<h4 id="paper-summary-10-title" tabindex="-1" autofocus>Summary</h4>
+<p>This paper gives a step-by-step method for finding the range and likelihood of outcomes when a financial quantity adds up effects from several dates. It extends the earlier calculation of hedging errors to a broader class of price models and other hedging rules, and gives another way to price options tied to an average price. The numerical examples were accurate across tasks that included hedging errors, option pricing, and a statistical test.</p>
+<h5>Earlier work</h5><ul class="paper-summary-links">
+<li><a href="https://doi.org/10.4208/eajam.010116.220516a">Distribution of discrete time delta-hedging error via a recursive relation ↗</a></li>
+<li><a href="https://arxiv.org/abs/1311.4969">Recursive formula for arithmetic Asian option prices ↗</a></li>
+</ul>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2020</div><div>
 <h3><a href="https://doi.org/10.1002/fut.22048">Systemic risk in market microstructure of crude oil and gasoline futures prices: a Hawkes flocking model approach</a></h3>
@@ -119,18 +234,36 @@ description: "Journal articles and working papers by Kyungsub Lee on point proce
 <p>Journal of Futures Markets</p>
 <a class="paperlink" href="https://doi.org/10.1002/fut.22048">Article ↗</a>
 <span aria-hidden="true"> · </span> <a class="paperlink" href="https://arxiv.org/abs/2012.04181">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Systemic risk in market microstructure of crude oil and gasoline futures prices: a Hawkes flocking model approach" aria-haspopup="dialog" aria-controls="paper-summary-11" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-11" aria-labelledby="paper-summary-11-title">
+<h4 id="paper-summary-11-title" tabindex="-1" autofocus>Summary</h4>
+<p>This study looks at how sudden price moves spread between crude oil and gasoline futures. It uses a Hawkes model to distinguish activity generated within each market from effects transmitted from the other. In about a decade of data, crude oil generated more of its own activity, while gasoline had the stronger influence on crude oil. That gap in influence narrowed over time.</p>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2020</div><div>
 <h3><a href="https://doi.org/10.7465/jkdi.2020.31.2.375">Tree based ensemble model for developing and evaluating automated valuation models: the case of Seoul residential apartment</a></h3>
 <p class="coauthors">with Inho Kim</p>
 <p>Journal of the Korean Data &amp; Information Science Society</p>
 <a class="paperlink" href="https://doi.org/10.7465/jkdi.2020.31.2.375">Article ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Tree based ensemble model for developing and evaluating automated valuation models: the case of Seoul residential apartment" aria-haspopup="dialog" aria-controls="paper-summary-12" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-12" aria-labelledby="paper-summary-12-title">
+<h4 id="paper-summary-12-title" tabindex="-1" autofocus>Summary</h4>
+<p>This study estimates Seoul apartment prices using models that combine many decision trees. It compared the models on more than 710,000 actual transactions from 2010 through 2018. The tree-based models performed better in the comparisons, and floor area and geographic location stood out as important inputs.</p>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2018</div><div>
 <h3><a href="https://doi.org/10.1080/1540496X.2018.1456917">Filtered historical simulation for initial margin of interest rate swap under Korean market</a></h3>
 <p class="coauthors">with Byoung Ki Seo</p>
 <p>Emerging Markets Finance and Trade</p>
 <a class="paperlink" href="https://doi.org/10.1080/1540496X.2018.1456917">Article ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Filtered historical simulation for initial margin of interest rate swap under Korean market" aria-haspopup="dialog" aria-controls="paper-summary-13" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-13" aria-labelledby="paper-summary-13-title">
+<h4 id="paper-summary-13-title" tabindex="-1" autofocus>Summary</h4>
+<p>This study estimates how much collateral a clearinghouse should require for interest rate swaps in Korea. It replays past rate changes after adjusting them for shifts in volatility. One common volatility model gave erratic estimates for short-term rates, so the paper proposes a way to make the estimates more stable.</p>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2017</div><div>
 <h3><a href="https://doi.org/10.1016/j.jempfin.2016.08.004">Marked Hawkes process modeling of price dynamics and volatility estimation</a></h3>
@@ -138,6 +271,18 @@ description: "Journal articles and working papers by Kyungsub Lee on point proce
 <p>Journal of Empirical Finance</p>
 <a class="paperlink" href="https://doi.org/10.1016/j.jempfin.2016.08.004">Article ↗</a>
 <span aria-hidden="true"> · </span> <a class="paperlink" href="https://arxiv.org/abs/1907.12025">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Marked Hawkes process modeling of price dynamics and volatility estimation" aria-haspopup="dialog" aria-controls="paper-summary-14" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-14" aria-labelledby="paper-summary-14-title">
+<h4 id="paper-summary-14-title" tabindex="-1" autofocus>Summary</h4>
+<p>This paper extends an earlier Hawkes model of stock price changes to account for the size of each move. It examines whether large jumps change the chance of later moves and derives a way to estimate volatility from both the timing and size of jumps. In simulations and stock market data, the model gave useful estimates of how volatility changed during the trading day.</p>
+<h5>Earlier work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/1908.05089">Modeling microstructure price dynamics with symmetric Hawkes and diffusion model using ultra-high-frequency stock data ↗</a></li>
+</ul>
+<h5>Follow-up work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/2207.05939">Application of Hawkes volatility in the observation of filtered high‐frequency price process in tick structures ↗</a></li>
+</ul>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2017</div><div>
 <h3><a href="https://doi.org/10.1016/j.jedc.2017.04.004">Modeling microstructure price dynamics with symmetric Hawkes and diffusion model using ultra-high-frequency stock data</a></h3>
@@ -145,6 +290,18 @@ description: "Journal articles and working papers by Kyungsub Lee on point proce
 <p>Journal of Economic Dynamics and Control</p>
 <a class="paperlink" href="https://doi.org/10.1016/j.jedc.2017.04.004">Article ↗</a>
 <span aria-hidden="true"> · </span> <a class="paperlink" href="https://arxiv.org/abs/1908.05089">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Modeling microstructure price dynamics with symmetric Hawkes and diffusion model using ultra-high-frequency stock data" aria-haspopup="dialog" aria-controls="paper-summary-15" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-15" aria-labelledby="paper-summary-15-title">
+<h4 id="paper-summary-15-title" tabindex="-1" autofocus>Summary</h4>
+<p>This paper models small upward and downward stock price changes as events that can trigger more moves. It uses that model to estimate volatility over short intervals and develops a continuous version that is easier to analyze. In S&amp;P 500 stock data, the event model tracked changes in volatility during the day, and the continuous version showed similar patterns. Later work added jump sizes and allowed price moves to influence activity at several speeds.</p>
+<h5>Follow-up work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/2207.05939">Application of Hawkes volatility in the observation of filtered high‐frequency price process in tick structures ↗</a></li>
+<li><a href="https://arxiv.org/abs/2302.11822">Multi-kernel property in high-frequency price dynamics under Hawkes model ↗</a></li>
+<li><a href="https://arxiv.org/abs/2304.11883">Recurrent neural network based parameter estimation of Hawkes model on high-frequency financial data ↗</a></li>
+<li><a href="https://arxiv.org/abs/1907.12025">Marked Hawkes process modeling of price dynamics and volatility estimation ↗</a></li>
+</ul>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2017</div><div>
 <h3><a href="https://doi.org/10.1007/s10614-016-9593-0">Performance of tail hedged portfolio with third moment variation swap</a></h3>
@@ -152,24 +309,60 @@ description: "Journal articles and working papers by Kyungsub Lee on point proce
 <p>Computational Economics</p>
 <a class="paperlink" href="https://doi.org/10.1007/s10614-016-9593-0">Article ↗</a>
 <span aria-hidden="true"> · </span> <a class="paperlink" href="https://arxiv.org/abs/1908.05105">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Performance of tail hedged portfolio with third moment variation swap" aria-haspopup="dialog" aria-controls="paper-summary-16" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-16" aria-labelledby="paper-summary-16-title">
+<h4 id="paper-summary-16-title" tabindex="-1" autofocus>Summary</h4>
+<p>This study tests a contract introduced in earlier work to protect a portfolio against unusually large losses. It calculates the probability of gains and losses with and without the contract under models where volatility changes and prices can jump. In those models, the protected portfolio had more balanced gains and losses and fewer extreme outcomes.</p>
+<h5>Earlier work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/1311.4973">High moment variations and their application ↗</a></li>
+</ul>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2017</div><div>
 <h3><a href="https://doi.org/10.12732/ijpam.v114i3.17">Risk-neutral option pricing under GARCH intensity model</a></h3>
 <p>International Journal of Pure and Applied Mathematics</p>
 <a class="paperlink" href="https://doi.org/10.12732/ijpam.v114i3.17">Article ↗</a>
 <span aria-hidden="true"> · </span> <a class="paperlink" href="https://arxiv.org/abs/1908.05405">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Risk-neutral option pricing under GARCH intensity model" aria-haspopup="dialog" aria-controls="paper-summary-17" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-17" aria-labelledby="paper-summary-17-title">
+<h4 id="paper-summary-17-title" tabindex="-1" autofocus>Summary</h4>
+<p>This paper takes an earlier model that tracks upward and downward stock price moves separately and adapts it to price options. The model allows volatility to cluster and to respond differently to gains and losses. It shows how the volatility used to price options can differ from the volatility estimated from past returns.</p>
+<h5>Earlier work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/1311.4977">Conditional correlation in asset return and GARCH intensity model ↗</a></li>
+</ul>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2016</div><div>
 <h3><a href="https://doi.org/10.4208/eajam.010116.220516a">Distribution of discrete time delta-hedging error via a recursive relation</a></h3>
 <p class="coauthors">with Minseok Park and Geon Ho Choe</p>
 <p>East Asian Journal on Applied Mathematics</p>
 <a class="paperlink" href="https://doi.org/10.4208/eajam.010116.220516a">Article ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Distribution of discrete time delta-hedging error via a recursive relation" aria-haspopup="dialog" aria-controls="paper-summary-18" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-18" aria-labelledby="paper-summary-18-title">
+<h4 id="paper-summary-18-title" tabindex="-1" autofocus>Summary</h4>
+<p>Even a carefully managed option hedge can gain or lose money when it is adjusted only at set times. This paper works backward from the end of the hedge to estimate how likely different gains and losses are. It computes those probabilities for price models with and without sudden jumps and compares the estimates with simulations. A later paper extended the method to more general price models and other hedging rules.</p>
+<h5>Follow-up work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/1908.04959">Computational method for probability distribution on recursive relationships in financial applications ↗</a></li>
+</ul>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2016</div><div>
 <h3><a href="https://doi.org/10.1515/snde-2014-0037">Probabilistic and statistical properties of moment variations and their use in inference and estimation based on high frequency return data</a></h3>
 <p>Studies in Nonlinear Dynamics and Econometrics</p>
 <a class="paperlink" href="https://doi.org/10.1515/snde-2014-0037">Article ↗</a>
 <span aria-hidden="true"> · </span> <a class="paperlink" href="https://arxiv.org/abs/1311.5036">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Probabilistic and statistical properties of moment variations and their use in inference and estimation based on high frequency return data" aria-haspopup="dialog" aria-controls="paper-summary-19" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-19" aria-labelledby="paper-summary-19-title">
+<h4 id="paper-summary-19-title" tabindex="-1" autofocus>Summary</h4>
+<p>This study takes measures introduced in earlier work for how uneven stock returns are and how often extreme moves occur. It uses those measures, calculated from high-frequency S&amp;P 500 data, to estimate how market volatility changes over time. A simpler estimation method performed well compared with a more complex method that made greater use of patterns across successive days.</p>
+<h5>Earlier work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/1311.4973">High moment variations and their application ↗</a></li>
+</ul>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2014</div><div>
 <h3><a href="https://doi.org/10.1007/s10182-013-0219-8">Conditional correlation in asset return and GARCH intensity model</a></h3>
@@ -177,6 +370,15 @@ description: "Journal articles and working papers by Kyungsub Lee on point proce
 <p>AStA Advances in Statistical Analysis</p>
 <a class="paperlink" href="https://doi.org/10.1007/s10182-013-0219-8">Article ↗</a>
 <span aria-hidden="true"> · </span> <a class="paperlink" href="https://arxiv.org/abs/1311.4977">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Conditional correlation in asset return and GARCH intensity model" aria-haspopup="dialog" aria-controls="paper-summary-20" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-20" aria-labelledby="paper-summary-20-title">
+<h4 id="paper-summary-20-title" tabindex="-1" autofocus>Summary</h4>
+<p>This paper models upward and downward price moves separately to study whether gains and losses relate differently to past volatility. The rates of the two kinds of moves change over time, which lets the model capture periods of unusually calm or volatile trading. In S&amp;P 500 data, allowing for the difference between gains and losses modestly improved the model&#x27;s fit. A later paper adapted the same model to price options.</p>
+<h5>Follow-up work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/1908.05405">Risk-neutral option pricing under GARCH intensity model ↗</a></li>
+</ul>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2014</div><div>
 <h3><a href="https://doi.org/10.1002/fut.21635">High moment variations and their application</a></h3>
@@ -184,12 +386,31 @@ description: "Journal articles and working papers by Kyungsub Lee on point proce
 <p>Journal of Futures Markets</p>
 <a class="paperlink" href="https://doi.org/10.1002/fut.21635">Article ↗</a>
 <span aria-hidden="true"> · </span> <a class="paperlink" href="https://arxiv.org/abs/1311.4973">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of High moment variations and their application" aria-haspopup="dialog" aria-controls="paper-summary-21" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-21" aria-labelledby="paper-summary-21-title">
+<h4 id="paper-summary-21-title" tabindex="-1" autofocus>Summary</h4>
+<p>This paper uses high-frequency prices to measure whether gains and losses are unbalanced and how prone returns are to extreme moves. It also shows how contracts tied to these measures can make a portfolio&#x27;s returns more balanced and extreme outcomes less frequent under the model. Later studies used the measures to estimate volatility and examined one of the contracts in more detail.</p>
+<h5>Follow-up work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/1908.05105">Performance of tail hedged portfolio with third moment variation swap ↗</a></li>
+<li><a href="https://arxiv.org/abs/1311.5036">Probabilistic and statistical properties of moment variations and their use in inference and estimation based on high frequency return data ↗</a></li>
+</ul>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <article class="pub"><div class="year">2014</div><div>
 <h3><a href="https://doi.org/10.1002/fut.21591">Recursive formula for arithmetic Asian option prices</a></h3>
 <p>Journal of Futures Markets</p>
 <a class="paperlink" href="https://doi.org/10.1002/fut.21591">Article ↗</a>
 <span aria-hidden="true"> · </span> <a class="paperlink" href="https://arxiv.org/abs/1311.4969">arXiv ↗</a>
+<span aria-hidden="true"> · </span> <button type="button" class="paperlink paper-summary-button" aria-label="Summary of Recursive formula for arithmetic Asian option prices" aria-haspopup="dialog" aria-controls="paper-summary-22" onclick="document.getElementById(this.getAttribute('aria-controls')).showModal()">Summary</button>
+<dialog class="paper-summary" id="paper-summary-22" aria-labelledby="paper-summary-22-title">
+<h4 id="paper-summary-22-title" tabindex="-1" autofocus>Summary</h4>
+<p>This paper develops a step-by-step formula for pricing an option whose payoff depends on the average of several observed prices. The method uses the prices of ordinary European options as inputs. Numerical examples show how it works with both smooth price changes and sudden jumps, and a later paper gives a different calculation using the model&#x27;s price probabilities directly.</p>
+<h5>Follow-up work</h5><ul class="paper-summary-links">
+<li><a href="https://arxiv.org/abs/1908.04959">Computational method for probability distribution on recursive relationships in financial applications ↗</a></li>
+</ul>
+<form method="dialog"><button>Close</button></form>
+</dialog>
 </div></article>
 <!-- generated:journal:end -->
 </main>

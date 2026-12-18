@@ -5,6 +5,10 @@
     "url": "https://arxiv.org/abs/2609.06422",
     "coauthors": [
       "Kennedy Titus Kayaki"
+    ],
+    "plain_summary": "This study extends an earlier long-memory volatility model so that gains and losses can affect volatility with different strengths and for different lengths of time. Across five stock indices and Bitcoin, the clearest difference was in the size of the initial effect. Some markets also showed a difference in how long the effect lasted. Forecasts on later data were broadly comparable with those from standard models.",
+    "earlier_studies": [
+      "https://arxiv.org/abs/2607.25189"
     ]
   },
   {
@@ -13,11 +17,20 @@
     "url": "https://arxiv.org/abs/2607.25189",
     "coauthors": [
       "Kennedy Titus Kayaki"
+    ],
+    "plain_summary": "This study adapts a method from earlier work on waiting times between market events to estimate volatility. The model updates just two numbers after each shock, one for current volatility and one for how slowly the shock's influence fades. It captured persistent volatility and gave competitive forecasts, although a standard long-memory model had lower average forecast error on the measure used. A follow-up lets gains and losses affect volatility differently.",
+    "earlier_studies": [
+      "https://arxiv.org/abs/2607.20838"
     ]
   },
   {
     "title": "A Markov duration model with power-law decay via level-slope matching",
     "year": 2026,
-    "url": "https://arxiv.org/abs/2607.20838"
+    "url": "https://arxiv.org/abs/2607.20838",
+    "plain_summary": "This study builds on earlier work on the time between price changes by allowing the effect of past moves to fade more slowly. It tracks that effect with two numbers, the current strength and how quickly it fades. In S&P 500 futures and Nvidia stock quote data, the slower decay gave better probability forecasts than a faster-decay version, while comparisons with another standard model depended on the size of the price change studied. A later study adapted the same update rule to volatility.",
+    "earlier_studies": [
+      "https://doi.org/10.1002/for.70209",
+      "https://doi.org/10.1007/s11009-025-10159-5"
+    ]
   }
 ]

@@ -26,9 +26,9 @@ def coauthors(names):
     return ", ".join(names[:-1]) + ", and " + names[-1]
 
 
-def articles(papers, working=False):
+def articles(papers, working=False, show_summaries=False):
     result = []
-    for paper in papers:
+    for number, paper in enumerate(papers, start=1):
         url = escape(paper["url"], quote=True)
         parts = [f'<article class="pub"><div class="year">{paper["year"]}</div><div>',
                  f'<h3><a href="{url}">{escape(paper["title"])}</a></h3>']
@@ -39,6 +39,19 @@ def articles(papers, working=False):
         parts.append(f'<a class="paperlink" href="{url}">{label} ↗</a>')
         if not working and paper.get("arxiv"):
             parts.append(f'<span aria-hidden="true"> · </span> <a class="paperlink" href="{escape(paper["arxiv"], quote=True)}">arXiv ↗</a>')
+        if show_summaries and paper.get("plain_summary"):
+            dialog_id = f'paper-summary-{number}'
+            parts.extend([
+                f'<button type="button" class="paper-summary-button" aria-haspopup="dialog" aria-controls="{dialog_id}" '
+                'onclick="document.getElementById(this.getAttribute(\'aria-controls\')).showModal()">Plain-language summary</button>',
+                f'<dialog class="paper-summary" id="{dialog_id}" aria-labelledby="{dialog_id}-title">',
+                f'<h4 id="{dialog_id}-title" tabindex="-1" autofocus>Plain-language summary</h4>',
+                f'<p>{escape(paper["plain_summary"])}</p>',
+            ])
+            if paper.get("earlier_study"):
+                earlier_study = escape(paper["earlier_study"], quote=True)
+                parts.append(f'<p><a href="{earlier_study}">Earlier study ↗</a></p>')
+            parts.extend(['<form method="dialog"><button>Close</button></form>', '</dialog>'])
         parts.append('</div></article>')
         result.append("\n".join(parts))
     return "\n".join(result)
@@ -58,7 +71,7 @@ def main():
     working = sorted(json.loads(read("working-papers.json")), key=lambda p: -p["year"])
     blocks = {
         "index": {"recent": articles(papers[:3]), "working": articles(working, True)},
-        "research": {"journal": articles(papers), "working": articles(working, True)},
+        "research": {"journal": articles(papers, show_summaries=True), "working": articles(working, True)},
         "cv": {"journal": articles(papers), "working": articles(working, True)},
     }
     sources = {}

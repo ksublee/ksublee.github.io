@@ -4,7 +4,9 @@
     "year": 2026,
     "journal": "Journal of Forecasting",
     "url": "https://doi.org/10.1002/for.70209",
-    "arxiv": "https://arxiv.org/abs/2604.00346"
+    "arxiv": "https://arxiv.org/abs/2604.00346",
+    "plain_summary": "This study predicts how long it will take for the midpoint between a stock's best buy and sell prices to change again. It follows up on a model introduced in 2025 and shows when that model is stable over time. The model lets recent price changes have an effect that gradually fades, and it can account for both very short and unusually long waits. In tests on Apple stock data, one version came closest to the observed waiting times when errors were measured in units of time, while other models did better when errors were measured in proportion to each wait.",
+    "earlier_study": "https://arxiv.org/abs/2401.13890"
   },
   {
     "title": "Price predictability in limit order book with deep learning model",

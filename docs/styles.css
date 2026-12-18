@@ -8,3 +8,35 @@
 @media print{@page{size:A4;margin:16mm}body{font-size:10pt;line-height:1.45}.main{max-width:none;margin:0;padding:0;font-size:10pt}h2{font-size:17pt;margin:24px 0 12px;break-after:avoid}h3{break-after:avoid}.role{font-size:11pt}.timeline li{padding:9px 0}.timeline strong{font-size:10pt}.timeline span{font-size:9pt}.pub{padding:10px 0;grid-template-columns:38px 1fr;gap:10px}.pub h3{font-size:10pt;line-height:1.4}.pub p,.year{font-size:9pt}.pub .paperlink{font-size:8pt}}
 
 .interests{padding-left:20px}.interests li{margin:4px 0}.contact .interests{color:var(--muted);font-size:15px}
+
+.paper-summary-button, .paper-summary button {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: var(--accent);
+  cursor: pointer;
+  font: inherit;
+  font-size: 14px;
+  padding: 3px 9px;
+}
+.paper-summary-button { margin: 6px 0 0 10px; }
+.paper-summary-button:hover, .paper-summary button:hover { border-color: var(--accent); }
+.paper-summary-button:focus-visible, .paper-summary button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+.paper-summary {
+  width: 560px;
+  max-width: calc(100% - 32px);
+  max-height: calc(100% - 32px);
+  overflow: auto;
+  padding: clamp(18px, 4vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--text);
+}
+.paper-summary::backdrop { background: rgb(24 51 72 / 45%); }
+.paper-summary h4 { margin: 0 0 12px; color: var(--ink); font-size: 20px; }
+.pub .paper-summary p { margin: 0 0 14px; color: var(--text); font-size: 16px; }
+.paper-summary form { text-align: right; }

@@ -9,7 +9,7 @@
 
 .interests{padding-left:20px}.interests li{margin:4px 0}.contact .interests{color:var(--muted);font-size:15px}
 
-.paper-summary-button {
+.paper-summary-button, .paper-summary-jump {
   appearance: none;
   background: none;
   border: 0;
@@ -20,8 +20,9 @@
   text-decoration: underline;
   text-underline-offset: 4px;
 }
-.paper-summary-button:hover { color: var(--ink); }
-.paper-summary button {
+.paper-summary-jump { text-align: left; }
+.paper-summary-button:hover, .paper-summary-jump:hover { color: var(--ink); }
+.paper-summary form button {
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: 4px;
@@ -31,7 +32,7 @@
   font-size: 14px;
   padding: 3px 9px;
 }
-.paper-summary button:hover { border-color: var(--accent); }
+.paper-summary form button:hover { border-color: var(--accent); }
 .paper-summary-button:focus-visible, .paper-summary button:focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 3px;
@@ -50,6 +51,7 @@
 .paper-summary::backdrop { background: rgb(24 51 72 / 45%); }
 .paper-summary h4 { margin: 0 0 12px; color: var(--ink); font-size: 20px; }
 .pub .paper-summary p { margin: 0 0 14px; color: var(--text); font-size: 16px; }
+.pub .paper-summary .paper-summary-title { color: var(--muted); font-size: 14px; line-height: 1.5; }
 .paper-summary h5 { margin: 12px 0 4px; color: var(--ink); font-size: 14px; }
 .paper-summary-links { margin: 0 0 14px; padding-left: 18px; font-size: 14px; line-height: 1.5; }
 .paper-summary-links li + li { margin-top: 5px; }

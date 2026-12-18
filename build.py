@@ -36,9 +36,9 @@ def research_links(papers):
     return links
 
 
-def articles(papers, working=False, related=None):
+def articles(papers, working=False, related=None, summary_ids=None):
     result = []
-    for number, paper in enumerate(papers, start=1):
+    for paper in papers:
         url = escape(paper["url"], quote=True)
         parts = [f'<article class="pub"><div class="year">{paper["year"]}</div><div>',
                  f'<h3><a href="{url}">{escape(paper["title"])}</a></h3>']
@@ -49,25 +49,32 @@ def articles(papers, working=False, related=None):
         parts.append(f'<a class="paperlink" href="{url}">{label} ↗</a>')
         if not working and paper.get("arxiv"):
             parts.append(f'<span aria-hidden="true"> · </span> <a class="paperlink" href="{escape(paper["arxiv"], quote=True)}">arXiv ↗</a>')
-        if related is not None and paper.get("plain_summary"):
-            prefix = 'paper-summary-working' if working else 'paper-summary'
-            dialog_id = f'{prefix}-{number}'
+        if summary_ids and paper['url'] in summary_ids:
+            dialog_id = summary_ids[paper['url']]
             accessible_label = escape(f'Summary of {paper["title"]}', quote=True)
             parts.extend([
                 '<span aria-hidden="true"> · </span> '
                 f'<button type="button" class="paperlink paper-summary-button" aria-label="{accessible_label}" '
-                f'aria-haspopup="dialog" aria-controls="{dialog_id}" '
-                'onclick="document.getElementById(this.getAttribute(\'aria-controls\')).showModal()">Summary</button>',
-                f'<dialog class="paper-summary" id="{dialog_id}" aria-labelledby="{dialog_id}-title">',
+                f'aria-haspopup="dialog" aria-controls="{dialog_id}">Summary</button>',
+                f'<dialog class="paper-summary" id="{dialog_id}" aria-labelledby="{dialog_id}-title {dialog_id}-paper">',
                 f'<h4 id="{dialog_id}-title" tabindex="-1" autofocus>Summary</h4>',
+                f'<p class="paper-summary-title" id="{dialog_id}-paper">{escape(paper["title"])}</p>',
                 f'<p>{escape(paper["plain_summary"])}</p>',
             ])
             for label, studies in related[paper['url']].items():
                 if studies:
                     parts.append(f'<h5>{label}</h5><ul class="paper-summary-links">')
                     for study in studies:
-                        link = escape(study.get("arxiv", study["url"]), quote=True)
-                        parts.append(f'<li><a href="{link}">{escape(study["title"])} ↗</a></li>')
+                        title = escape(study['title'])
+                        target = summary_ids.get(study['url'])
+                        if target:
+                            parts.append(
+                                f'<li><button type="button" class="paper-summary-jump" aria-haspopup="dialog" '
+                                f'aria-controls="{target}">{title}</button></li>'
+                            )
+                        else:
+                            link = escape(study.get('arxiv', study['url']), quote=True)
+                            parts.append(f'<li><a href="{link}">{title} ↗</a></li>')
                     parts.append('</ul>')
             parts.extend(['<form method="dialog"><button>Close</button></form>', '</dialog>'])
         parts.append('</div></article>')
@@ -88,9 +95,18 @@ def main():
     papers = sorted(json.loads(read("publications.json")), key=lambda p: -p["year"])
     working = sorted(json.loads(read("working-papers.json")), key=lambda p: -p["year"])
     links = research_links(papers + working)
+    summary_ids = {
+        paper['url']: f'{prefix}-{number}'
+        for prefix, section in [('paper-summary', papers), ('paper-summary-working', working)]
+        for number, paper in enumerate(section, start=1)
+        if paper.get('plain_summary')
+    }
     blocks = {
         "index": {"recent": articles(papers[:3]), "working": articles(working, True)},
-        "research": {"journal": articles(papers, related=links), "working": articles(working, True, related=links)},
+        "research": {
+            "journal": articles(papers, related=links, summary_ids=summary_ids),
+            "working": articles(working, True, related=links, summary_ids=summary_ids),
+        },
         "cv": {"journal": articles(papers), "working": articles(working, True)},
     }
     sources = {}
